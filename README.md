@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ReachOut - Professional Mass Mailing System
 
-## Getting Started
+ReachOut is a premium cold outreach and mass mailing platform designed for businesses to scale their prospecting while maintaining high deliverability.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Dashboard**: Real-time analytics on email performance (Opens, Clicks, Deliverability).
+- **Campaign Wizard**: Step-by-step creation with dynamic variables like `{{first_name}}`.
+- **Spam Avoidance**: Built-in delivery throttling (Natural sending) to protect domain reputation.
+- **Infrastructure Health**: SPF, DKIM, and DMARC verification status.
+- **Premium UI**: Modern dark-mode interface with glassmorphism and smooth animations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Configure Infrastructure**:
+   Go to the **Settings** page to set up your SPF/DKIM records and link your Email Service Provider (Resend, SendGrid, etc.).
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Vanilla CSS with CSS-in-JS (Styled JSX)
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Fonts**: Inter & Outfit (Google Fonts)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Developed with ❤️ by Antigravity*
